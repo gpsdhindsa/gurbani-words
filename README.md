@@ -6,3 +6,5 @@ Punjabi word meanings for a personal Gurbani widget.
 - Meanings that begin with `^` were written by AI (Claude) and may have mistakes.
 
 One file for each first letter, in `words/`. One word to a line: `word=meaning|other meaning`.
+
+lists/: menu lists for the widget (bani numbers from BaniDB, Shabad numbers and authors from Shabad OS).
